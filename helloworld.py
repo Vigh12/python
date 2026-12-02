@@ -1,0 +1,11 @@
+print("vighnesh")
+print ("I am best")
+print("I am Rich")
+vighnesh =90
+print(vighnesh)
+name = input('What is your name? ')
+print('My name is :' +name)
+colour=input('What is Your Favourite Colour? ')
+print('My Favourite Colour is ' + colour)
+hobbies = input('What are your hobbies?')
+print('My Hobbies are '+ hobbies)
